@@ -49,9 +49,56 @@
       }
 }
 ```
-* POST /doctor/register
-* POST /staff/register
+**POST /doctor/register**
 
+* Request
+
+```
+{
+    "email" : "staff@gmail.com",
+    "password" : "password",
+    "username":"staff1",
+    "contactNumber":"123456",
+    "firstname":"abc",
+    "lastname":"xyz"
+}
+```
+* Response
+
+```
+{
+ "data":  
+  { 
+   "id ":6,
+   "token":
+"eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOjYsImlzcyI6Imh0dHA6XC9cL2NzcHItd2ViLWRldi5lbGFzdGljYmVhbnN0YWxrLmNvbVwvZG9jdG9yXC9yZWdpc3RlciIsImlhdCI6IjE0NDQxMTE0NzUiLCJleHAiOiIxNDQ0MTE1MDc1IiwibmJmIjoiMTQ0NDExMTQ3NSIsImp0aSI6ImMzNDc2MDJhYTkzNTAwODcwOTlkNDMxNTYxODliNDFhIn0.OZewJKmEiWM83X56sKtx7scJp6eJc7txP52K717W3T0"  }
+}
+```
+**POST /staff/register**
+
+* Request
+```
+{
+    "email" : "doctor@gmail.com",
+    "password" : "password",
+    "username":"doctor1",
+    "contactNumber":"123456",
+    "firstname":"abc",
+    "lastname":"xyz"
+}
+```
+
+* Response
+
+```
+{
+ "data":  
+  { 
+   "id ":7,
+   "token":
+"eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOjYsImlzcyI6Imh0dHA6XC9cL2NzcHItd2ViLWRldi5lbGFzdGljYmVhbnN0YWxrLmNvbVwvZG9jdG9yXC9yZWdpc3RlciIsImlhdCI6IjE0NDQxMTE0NzUiLCJleHAiOiIxNDQ0MTE1MDc1IiwibmJmIjoiMTQ0NDExMTQ3NSIsImp0aSI6ImMzNDc2MDJhYTkzNTAwODcwOTlkNDMxNTYxODliNDFhIn0.OZewJKmEiWM83X56sKtx7scJp6eJc7txP52K717W3T0"  }
+}
+```
 ## Login
 1. POST /adminLogin
   * Request 
