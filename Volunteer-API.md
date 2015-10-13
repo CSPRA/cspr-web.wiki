@@ -118,3 +118,20 @@ homePhoneNumber,email,voterId,adharId are optional.
   "id":1
 }
 ```
+
+#### Type : "screen"
+
+In this case, the patients would be registered already. The admin will schedule the screening of those patients and assign the volunteers to start screening. Here is the flow of action:
+
+1. On tapping on event of type "screen", the volunteer will be presented with a screen called "PatientList ViewController". Two API calls will be made, one to fetch the assigned patients and another to fetch questions. Then the viewcontroller will be populated by the list of patients. Now each cell will indicate whether the screening is complete or not. 
+
+2. On tapping the patient cell, the volunteer will be provided with a tabbar Controller with 3 tabs, Personal Info, Diagnosis Info and Diagnosis Photo.
+
+#### Type : "register_screen"
+
+In this case, the volunteer has to do both registration and screening. 
+1. 1. On tapping on event of type "register_screen", the volunteer will be presented with a screen called "PatientList ViewController". One API call will be made to fetch questions. There will be a button to indicate start screening.
+
+2. Then the volunteer will be provided with a tabbar Controller with 3 tabs, Personal Info, Diagnosis Info and Diagnosis Photo.
+
+The flow of saving diagnosis information is same as the "screen" type.
