@@ -1,7 +1,13 @@
 ### Description of work flow
 
-After login, the volunteer will be presented "My Assignments" screen where he/she can view the tasks assigned to them. 
+After login, the volunteer will be presented "My Assignments" screen where he/she can view the tasks assigned to them. In order to populate this view, the app should make the following call. By comparing stating and ending date of events, the assignments can be categorized as "Present Events", "Past Events" and "Future Events" with present events being on the top.
+The events can of following three types: 
+* register : In this case, the volunteer should store only basic information of a patient. No screening is to be performed. Hence in volunteer app, when the volunteer taps on an event of type "register", he/she should not see any option regarding screening. Detailed flow is explained in the next section.
+* screen : In this case, the patient is already registered. The volunteer will be assigned some patients to be screened by the admin. Hence on tapping on an event type "screen", the volunteer will be presented a list of patients whose personal information are already presented.
 
+* register_screen: In this case, the volunteer has to perform both registration and screening.
+
+### My Assignments
 **GET /volunteer/myScreeningAssignments**
 
 
@@ -46,4 +52,69 @@ http://cspr-web-dev.elasticbeanstalk.com/volunteer/myScreeningAssignments?token=
                      }
                 }
 ]}
+```
+
+### Event
+
+#### Type : "register"
+
+1. On tapping on event of type "register", the volunteer will be presented with a screen which lists the number of patients registered by volunteer. Let us call this "PatientList ViewController". When there are no registration, the screen will show "No registration done today.". There should be a button called "Register". 
+2. Tapping the button, a view/viewcontroller will be presented where the volunteer will enter the patient information. In the end, the information will be stored locally on tapping "Save". Now one entry will be created in "PatientList ViewController".
+3. Each cell have an indicator to show whether this entry is synced with the server or not. "Sync" button will be shown when the record is only in device, not on server. On tapping "Sync", the following API call will be made to save the record on the server and "Sync" button will be changed to "Delete". On tapping "Delete", the record will be deleted from local server. 
+**POST /registerPatient**
+```
+http://cspr-web-dev.elasticbeanstalk.com/registerPatient?token=token
+
+```
+**Request**
+
+```
+{
+    "eventId" : 1,
+    "registeredBy":2,
+    "name" : "Patient 1",
+    "dob" : "1985-10-01",
+    "gender":"male",
+    "maritalStatus":"married",
+    "address":"Lorem ipsum",
+    "homePhoneNumber":12334335,
+    "mobileNumber":12345678,
+    "email" : "abc@gmail.com",
+    "annualIncome" : 300000,
+    "occupation":"bussiness",
+    "education":"Secondary School",
+    "religion" :"Hindu",
+    "aliveChildrenCount":0,
+    "deceasedChildrenCount":0,
+    "voterId":"1234A59",
+    "adharId":"12343545"
+}
+homePhoneNumber,email,voterId,adharId are optional.
+
+```
+
+**Response**
+
+```
+{
+  "name":"Patient 1",
+  "dob":"1985-10-01",
+  "gender":"male",
+  "maritalStatus":"married",
+  "address":"Lorem ipsum",
+  "homePhoneNumber":12334335, 
+  "mobileNumber":12345678,
+  "email":"abc@gmail.com",
+  "annualIncome":300000,
+  "occupation":"bussiness",
+  "education":"Secondary School",
+  "religion":"Hindu",
+  "aliveChildrenCount":0,
+  "deceasedChildrenCount":0,
+  "voterId":"1234A59",
+  "adharId":"12343545",
+  "updated_at":"2015-10-13 12:19:11",
+  "created_at":"2015-10-13 12:19:11",
+  "id":1
+}
 ```
