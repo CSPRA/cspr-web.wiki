@@ -63,7 +63,7 @@ http://cspr-web-dev.elasticbeanstalk.com/volunteer/myScreeningAssignments?token=
 3. Each cell have an indicator to show whether this entry is synced with the server or not. "Sync" button will be shown when the record is only in device, not on server. On tapping "Sync", the following API call will be made to save the record on the server and "Sync" button will be changed to "Delete". On tapping "Delete", the record will be deleted from local server. 
 **POST /registerPatient**
 ```
-http://cspr-web-dev.elasticbeanstalk.com/registerPatient?token=token
+http://cspr-web-dev.elasticbeanstalk.com/volunteer/registerPatient?token=token
 
 ```
 **Request**
@@ -124,6 +124,8 @@ homePhoneNumber,email,voterId,adharId are optional.
 In this case, the patients would be registered already. The admin will schedule the screening of those patients and assign the volunteers to start screening. Here is the flow of action:
 
 1. On tapping on event of type "screen", the volunteer will be presented with a screen called "PatientList ViewController". Two API calls will be made, one to fetch the assigned patients and another to fetch questions. Then the viewcontroller will be populated by the list of patients. Now each cell will indicate whether the screening is complete or not. 
+
+
 
 2. On tapping the patient cell, the volunteer will be provided with a tabbar Controller with 3 tabs, Personal Info, Diagnosis Info and Diagnosis Photo.
 
