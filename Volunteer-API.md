@@ -172,7 +172,7 @@ http://cspr-web-dev.elasticbeanstalk.com/queries/1?token=token
 ```
 {
 
-    "sections":[
+     "sections":[
         {
             "sectionId":1,
             "questions":[
@@ -185,19 +185,22 @@ http://cspr-web-dev.elasticbeanstalk.com/queries/1?token=token
                     "units":null,
                     "options":[
                         {
-                            "id":3,
-                            "name":"Ex",
-                            "groupId":1
+                            "id":1,
+                            "name":"Yes",
+                            "groupId":1,
+                            "order":1
                         },
                         {
                             "id":2,
                             "name":"No",
-                            "groupId":1
+                            "groupId":1,
+                            "order":2
                         },
                         {
-                            "id":1,
-                            "name":"Yes",
-                            "groupId":1
+                            "id":3,
+                            "name":"Ex",
+                            "groupId":1,
+                            "order":3
                         }
                     ],
                     "questions":[
@@ -246,23 +249,7 @@ http://cspr-web-dev.elasticbeanstalk.com/queries/1?token=token
                     "type":"single choice",
                     "order":2,
                     "units":null,
-                    "options":[
-                        {
-                            "id":3,
-                            "name":"Ex",
-                            "groupId":1
-                        },
-                        {
-                            "id":2,
-                            "name":"No",
-                            "groupId":1
-                        },
-                        {
-                            "id":1,
-                            "name":"Yes",
-                            "groupId":1
-                        }
-                    ],
+                    "options":[],
                     "questions":[
                         {
                             "queryId":8,
@@ -311,19 +298,22 @@ http://cspr-web-dev.elasticbeanstalk.com/queries/1?token=token
                     "units":null,
                     "options":[
                         {
-                            "id":3,
-                            "name":"Ex",
-                            "groupId":1
+                            "id":1,
+                            "name":"Yes",
+                            "groupId":1,
+                            "order":1
                         },
                         {
                             "id":2,
                             "name":"No",
-                            "groupId":1
+                            "groupId":1,
+                            "order":2
                         },
                         {
-                            "id":1,
-                            "name":"Yes",
-                            "groupId":1
+                            "id":3,
+                            "name":"Ex",
+                            "groupId":1,
+                            "order":3
                         }
                     ],
                     "questions":[
@@ -374,19 +364,22 @@ http://cspr-web-dev.elasticbeanstalk.com/queries/1?token=token
                     "units":null,
                     "options":[
                         {
-                            "id":3,
-                            "name":"Ex",
-                            "groupId":1
+                            "id":1,
+                            "name":"Yes",
+                            "groupId":1,
+                            "order":1
                         },
                         {
                             "id":2,
                             "name":"No",
-                            "groupId":1
+                            "groupId":1,
+                            "order":2
                         },
                         {
-                            "id":1,
-                            "name":"Yes",
-                            "groupId":1
+                            "id":3,
+                            "name":"Ex",
+                            "groupId":1,
+                            "order":3
                         }
                     ],
                     "questions":[
@@ -437,14 +430,16 @@ http://cspr-web-dev.elasticbeanstalk.com/queries/1?token=token
                     "units":null,
                     "options":[
                         {
-                            "id":5,
-                            "name":"Non-Veg",
-                            "groupId":2
-                        },
-                        {
                             "id":4,
                             "name":"Veg",
-                            "groupId":2
+                            "groupId":2,
+                            "order":1
+                        },
+                        {
+                            "id":5,
+                            "name":"Non-Veg",
+                            "groupId":2,
+                            "order":2
                         }
                     ],
                     "questions":[
@@ -457,29 +452,34 @@ http://cspr-web-dev.elasticbeanstalk.com/queries/1?token=token
                             "units":null,
                             "options":[
                                 {
-                                    "id":10,
-                                    "name":"Beef",
-                                    "groupId":3
-                                },
-                                {
-                                    "id":9,
-                                    "name":"Meat",
-                                    "groupId":3
-                                },
-                                {
-                                    "id":8,
-                                    "name":"Dry Fish",
-                                    "groupId":3
+                                    "id":6,
+                                    "name":"Eggs",
+                                    "groupId":3,
+                                    "order":1
                                 },
                                 {
                                     "id":7,
                                     "name":"Fresh Fish",
-                                    "groupId":3
+                                    "groupId":3,
+                                    "order":2
                                 },
                                 {
-                                    "id":6,
-                                    "name":"Eggs",
-                                    "groupId":3
+                                    "id":8,
+                                    "name":"Dry Fish",
+                                    "groupId":3,
+                                    "order":3
+                                },
+                                {
+                                    "id":9,
+                                    "name":"Meat",
+                                    "groupId":3,
+                                    "order":4
+                                },
+                                {
+                                    "id":10,
+                                    "name":"Beef",
+                                    "groupId":3,
+                                    "order":5
                                 }
                             ],
                             "questions":[
@@ -518,24 +518,28 @@ http://cspr-web-dev.elasticbeanstalk.com/queries/1?token=token
                             "units":null,
                             "options":[
                                 {
-                                    "id":14,
-                                    "name":"Other Junk Food",
-                                    "groupId":4
-                                },
-                                {
-                                    "id":13,
-                                    "name":"Soda\/ Cola",
-                                    "groupId":4
+                                    "id":11,
+                                    "name":"Pizzas\/ Burgers",
+                                    "groupId":4,
+                                    "order":1
                                 },
                                 {
                                     "id":12,
                                     "name":"Fries\/ Bhajjis",
-                                    "groupId":4
+                                    "groupId":4,
+                                    "order":2
                                 },
                                 {
-                                    "id":11,
-                                    "name":"Pizzas\/ Burgers",
-                                    "groupId":4
+                                    "id":13,
+                                    "name":"Soda\/ Cola",
+                                    "groupId":4,
+                                    "order":3
+                                },
+                                {
+                                    "id":14,
+                                    "name":"Other Junk Food",
+                                    "groupId":4,
+                                    "order":4
                                 }
                             ],
                             "questions":[
@@ -557,34 +561,40 @@ http://cspr-web-dev.elasticbeanstalk.com/queries/1?token=token
                     "units":null,
                     "options":[
                         {
-                            "id":20,
-                            "name":"Others Diseases",
-                            "groupId":5
-                        },
-                        {
-                            "id":19,
-                            "name":"Cancer",
-                            "groupId":5
-                        },
-                        {
-                            "id":18,
-                            "name":"Heart Diseases",
-                            "groupId":5
-                        },
-                        {
-                            "id":17,
-                            "name":"TB",
-                            "groupId":5
+                            "id":15,
+                            "name":"Diabetes",
+                            "groupId":5,
+                            "order":1
                         },
                         {
                             "id":16,
                             "name":"BP",
-                            "groupId":5
+                            "groupId":5,
+                            "order":2
                         },
                         {
-                            "id":15,
-                            "name":"Diabetes",
-                            "groupId":5
+                            "id":17,
+                            "name":"TB",
+                            "groupId":5,
+                            "order":3
+                        },
+                        {
+                            "id":18,
+                            "name":"Heart Diseases",
+                            "groupId":5,
+                            "order":4
+                        },
+                        {
+                            "id":19,
+                            "name":"Cancer",
+                            "groupId":5,
+                            "order":5
+                        },
+                        {
+                            "id":20,
+                            "name":"Others Diseases",
+                            "groupId":5,
+                            "order":6
                         }
                     ],
                     "questions":[
@@ -1099,14 +1109,16 @@ http://cspr-web-dev.elasticbeanstalk.com/queries/1?token=token
                             "units":null,
                             "options":[
                                 {
-                                    "id":41,
-                                    "name":"Bottle Feeding",
-                                    "groupId":9
-                                },
-                                {
                                     "id":40,
                                     "name":"Breast Feeding",
-                                    "groupId":9
+                                    "groupId":9,
+                                    "order":1
+                                },
+                                {
+                                    "id":41,
+                                    "name":"Bottle Feeding",
+                                    "groupId":9,
+                                    "order":2
                                 }
                             ],
                             "questions":[
@@ -1171,49 +1183,58 @@ http://cspr-web-dev.elasticbeanstalk.com/queries/1?token=token
                     "units":null,
                     "options":[
                         {
-                            "id":39,
-                            "name":"Post FX",
-                            "groupId":8
-                        },
-                        {
-                            "id":38,
-                            "name":"ENDO",
-                            "groupId":8
-                        },
-                        {
-                            "id":37,
-                            "name":"ECTO",
-                            "groupId":8
-                        },
-                        {
-                            "id":36,
-                            "name":"PAP Smear",
-                            "groupId":8
-                        },
-                        {
-                            "id":35,
-                            "name":"Biopsy",
-                            "groupId":8
-                        },
-                        {
-                            "id":34,
-                            "name":"FNAC",
-                            "groupId":8
-                        },
-                        {
-                            "id":33,
-                            "name":"BA Swallow",
-                            "groupId":8
+                            "id":31,
+                            "name":"ECG",
+                            "groupId":8,
+                            "order":1
                         },
                         {
                             "id":32,
                             "name":"Chest X Ray",
-                            "groupId":8
+                            "groupId":8,
+                            "order":2
                         },
                         {
-                            "id":31,
-                            "name":"ECG",
-                            "groupId":8
+                            "id":33,
+                            "name":"BA Swallow",
+                            "groupId":8,
+                            "order":3
+                        },
+                        {
+                            "id":34,
+                            "name":"FNAC",
+                            "groupId":8,
+                            "order":4
+                        },
+                        {
+                            "id":35,
+                            "name":"Biopsy",
+                            "groupId":8,
+                            "order":5
+                        },
+                        {
+                            "id":36,
+                            "name":"PAP Smear",
+                            "groupId":8,
+                            "order":6
+                        },
+                        {
+                            "id":37,
+                            "name":"ECTO",
+                            "groupId":8,
+                            "order":7
+                        },
+                        {
+                            "id":38,
+                            "name":"ENDO",
+                            "groupId":8,
+                            "order":8
+                        },
+                        {
+                            "id":39,
+                            "name":"Post FX",
+                            "groupId":8,
+                            "order":9
                         }
                     ],
                     "questions":[
