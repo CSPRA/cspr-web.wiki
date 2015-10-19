@@ -1247,11 +1247,39 @@ http://cspr-web-dev.elasticbeanstalk.com/queries/1?token=token
 }
 ```
 
+
+**POST diagnosisResponses**
+
+**Request**
+
+```
+{   "patientId":1,
+    "eventId":2,
+    "volunteerId":2,
+    "responses":[
+    {
+        "queryId"  : 19,  
+        "booleanAnswer":"yes"
+    },
+    {
+        "queryId"  : 20,  
+        "booleanAnswer":"yes"
+    }
+    
+    ]}
+```
+**Response**
+```
+{result:success}
+```
+
+
+
 #### Type : "register_screen"
 
 In this case, the volunteer has to do both registration and screening. 
-1. 1. On tapping on event of type "register_screen", the volunteer will be presented with a screen called "PatientList ViewController". One API call will be made to fetch questions. There will be a button to indicate start screening.
+1. On tapping on event of type "register_screen", the volunteer will be presented with a screen called "PatientList ViewController". One API call will be made to fetch questions. There will be a button to indicate start screening.
 
-2. Then the volunteer will be provided with a tabbar Controller with 3 tabs, Personal Info, Diagnosis Info and Diagnosis Photo.
+2. Then the volunteer will be provided with controllers with Personal Info, Diagnosis Info and Diagnosis Photo.
 
 The flow of saving diagnosis information is same as the "screen" type.
