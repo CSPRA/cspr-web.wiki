@@ -1248,10 +1248,13 @@ http://cspr-web-dev.elasticbeanstalk.com/queries/1?token=token
 ```
 
 
-**POST diagnosisResponses**
+**POST /diagnosisResponses**
 
 **Request**
 
+```
+http://cspr-web-dev.elasticbeanstalk.com/diagnosisResponses?token="token"
+```
 ```
 {   "patientId":1,
     "eventId":2,
@@ -1273,8 +1276,16 @@ http://cspr-web-dev.elasticbeanstalk.com/queries/1?token=token
 {result:success}
 ```
 
+** POST /diagnosisImage/{screeningId}
 
-
+**Request**
+```
+http://cspr-web-dev.elasticbeanstalk.com/diagnosisImage/1?token="token"
+```
+**Response**
+```
+{result:success}
+```
 #### Type : "register_screen"
 
 In this case, the volunteer has to do both registration and screening. 
