@@ -1294,3 +1294,6 @@ In this case, the volunteer has to do both registration and screening.
 2. Then the volunteer will be provided with controllers with Personal Info, Diagnosis Info and Diagnosis Photo.
 
 The flow of saving diagnosis information is same as the "screen" type.
+First the personal details of the patient is stored using the API
+**http://cspr-web-dev.elasticbeanstalk.com/volunteer/registerPatient?token=token**
+This will return a patientId. This will be used in the second call to create an instance of screening(The call is not complete). This call will return a screeningID which will be used to save images.
