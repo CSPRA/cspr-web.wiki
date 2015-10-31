@@ -61,9 +61,9 @@ http://cspr-web-dev.elasticbeanstalk.com/volunteer/myScreeningAssignments?token=
 1. On tapping on event of type "register", the volunteer will be presented with a screen which lists the number of patients registered by volunteer. Let us call this "PatientList ViewController". When there are no registration, the screen will show "No registration done today.". There should be a button called "Register". 
 2. Tapping the button, a view/viewcontroller will be presented where the volunteer will enter the patient information. In the end, the information will be stored locally on tapping "Save". Now one entry will be created in "PatientList ViewController".
 3. Each cell have an indicator to show whether this entry is synced with the server or not. "Sync" button will be shown when the record is only in device, not on server. On tapping "Sync", the following API call will be made to save the record on the server and "Sync" button will be changed to "Delete". On tapping "Delete", the record will be deleted from local server. 
-**POST /registerPatient**
+**POST /patient**
 ```
-http://cspr-web-dev.elasticbeanstalk.com/volunteer/registerPatient?token=token
+http://cspr-web-dev.elasticbeanstalk.com/volunteer/patient?token=token
 
 ```
 **Request**
