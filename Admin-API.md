@@ -11,7 +11,7 @@
 9. [Fetch Events](#fetch-events)
 10. [Fetch Event](#fetch-event)
 
-### Fetch Statistics
+#### Fetch Statistics
 
 **GET /statistics?token=token**
 
@@ -27,7 +27,7 @@
 }
 ```
 
-### Approve Volunteers
+#### Approve Volunteers
 
 **POST /approveVolunteer/{volunteerId}token=token**
 
@@ -39,7 +39,7 @@
 }
 ```
 
-### Approve Doctors
+#### Approve Doctors
 
 **POST /approveDoctor/{doctorId}token=token**
 
