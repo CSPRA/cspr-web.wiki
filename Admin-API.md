@@ -1,4 +1,4 @@
-### Description Admin Functions
+### Endpoints for admin functions
 
 1. [Fetch Statistics](#fetch-statistics)
 2. [Approve Volunteers](#approve-volunteers) 
@@ -10,6 +10,9 @@
 8. [Create Event](#create-event)
 9. [Fetch Events](#fetch-events)
 10. [Fetch Event](#fetch-event)
+11. [Assign Doctor](#assign-doctor)
+12. [Assign Volunteer](#assign-volunteer)
+13. [Give Rating](#give-rating)
 
 #### Fetch Statistics
 
@@ -270,6 +273,124 @@ For 'register' type event formId is nil. FormId refers to the form(a set of ques
      "created_at":"2015-10-30 12:10:19",
      "updated_at":"2015-10-30 12:10:19"
     }
+}
+```
+
+#### Assign Doctor
+
+**POST /appointment?token=token
+
+**Request**
+
+```
+{
+  "doctorId" : 1,
+  "screeningId": 10
+}
+
+```
+
+**Response**
+
+```
+ {
+  "result":
+   {
+     "doctorId":4,
+     "screeningId":2,
+     "requestedBy":2,
+     "status":"pending",
+     "updated_at":"2015-11-02 09:59:33",
+     "created_at":"2015-11-02 09:59:33",
+     "id":8
+   }
+}
+```
+
+#### Assign Volunteer
+
+**POST /assignment/{eventId}?token=token**
+
+**Request**
+
+```
+{
+ "volunteerId":6,
+ "startDate":"2015-11-15",
+ "endDate":"2015-12-15"
+}
+```
+
+**Response**
+
+```
+{
+ "result":  
+  {
+   "id":5,
+   "eventId":2,
+   "volunteerId":6,
+   "startingDate":"2015-11-15",
+   "endingDate":"2015-12-15",
+   "created_at":"2015-11-02 10:48:17",
+   "updated_at":"2015-11-02 10:48:17" 
+ }
+}
+```
+#### Fetch volunteers for events
+
+**GET /assignments/{eventId}?token=token**
+
+**Response**
+
+```
+{
+ "result":[
+   {
+    "id":2,
+    "startingDate":"2015-11-15",
+    "endingDate":"2015-12-15",
+    "volunteer":{
+       "id":2,
+       "name":"volunteer1",
+       "email":"volunteer1@gmail.com"
+     }
+   },
+   {
+     "id":6,
+     "startingDate":"2015-11-15",
+     "endingDate":"2015-12-15",
+     "volunteer":{
+        "id":6,
+        "name":"volunteer2",
+        "email":"volunteer2@gmail.com"
+      }
+   }
+]}
+```
+#### Give Rating
+
+**POST /rating?token="token"**
+
+Rating should be from 1 to 5
+
+**Request**
+
+```
+{
+ "userId":3,
+ "ratingValue":3.5
+}
+```
+
+**Response**
+
+```
+{
+ "result":
+  {
+    "rating":4 
+  }
 }
 ```
 
