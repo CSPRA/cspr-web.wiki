@@ -1,7 +1,15 @@
 ### Description Admin Functions
 
-
-[Approve Volunteers] (Page### Approve Volunteers) 
+1. [Fetch Statistics](#fetch-statistics)
+2. [Approve Volunteers](#approve-volunteers) 
+3. [Approve Doctors](#approve-doctors)
+4. [Create Cancer Type](#create-cancer-type)
+5. [Create Form](#create-form)
+6. [Add Queries to Form](#add-queries-to-form)
+7. [Fetch Queries](#fetch-queries)
+8. [Create Event](#create-event)
+9. [Fetch Events](#fetch-events)
+10. [Fetch Event](#fetch-event)
 
 ### Fetch Statistics
 
@@ -122,7 +130,7 @@ No parameter
         }
 }
 ```
-#### Add Queries
+#### Add Queries to Form
 
 **POST /addQuery/{formId}?token=token**
 
